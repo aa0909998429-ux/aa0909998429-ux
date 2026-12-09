@@ -6,6 +6,7 @@ Computer Science student at Chang Gung University interested in distributed syst
 
 | 專案 | 專案特色與技術重點 |
 |---|---|
+| 騎士工具箱 Rider Toolkit 🔒 | 以 HTML／CSS／JavaScript 打造的台灣機車騎士 App 手機原型：模擬 GPS 時速與測速照相提醒、依降雨機率換裝的雨衣吉祥物、22 縣市 368 鄉鎮打卡地圖、依車種調整的保養提醒；串接 Claude 做 AI 機車顧問與收據辨識，並以騎乘里程驅動寵物養成與依新車價分級的機車卡抽卡。 · repo 不公開 |
 | [AI 智慧交通號誌控制](https://github.com/aa0909998429-ux/traffic-agent-project) | 以 SUMO／TraCI 建立 2×2 四路口模擬，比較固定號誌、單一 Agent 與多 Agent 協調；完成 4 種正式情境、120 次實驗，並提供互動式網站 DEMO。 |
 | [Smart Medicine Cabinet](https://github.com/aa0909998429-ux/Smart_Medicine_Cabinet) | 使用 Flutter 建置智慧藥櫃原型，整合中／日文 OCR、SQLite 本機藥品搜尋、庫存追蹤、症狀篩選與重複有效成分提醒。 |
 | [Distributed Wikipedia TF-IDF](https://github.com/aa0909998429-ux/distributed-wikipedia-tfidf) | 以 Docker Compose 建置分散式 Wikipedia 爬蟲，搭配 PHP 儀表板、3 個 Python Worker、Jieba 中文斷詞與 TF-IDF 關鍵字分析。 |
