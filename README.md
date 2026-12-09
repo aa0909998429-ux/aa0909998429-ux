@@ -1,76 +1,42 @@
 # Hi, I'm Kuan-Wei (Eric) Peng 👋
 
-我是長庚大學資訊工程學系學生，主要關注 **AI Agent、系統整合、資料分析與互動式應用**。  
-我喜歡把課堂概念做成能實際執行、測試與展示的作品，也會在文件中清楚區分已完成、待驗證與後續規劃。
+Computer Science student at Chang Gung University interested in distributed systems, data analysis, and practical software engineering.
 
-## 精選專案
+## 個人專案
 
-### 🚦 [AI 智慧交通號誌控制](https://github.com/aa0909998429-ux/traffic-agent-project)
-
-以 SUMO 與 TraCI 建立 2×2 四路口模擬，比較固定號誌、單一 Agent 與多 Agent 協調控制。
-
-- 建立一般、尖峰、事故與高左轉四種正式情境
-- 完成 3 種控制方式 × 4 種情境 × 10 組亂數種子的 120 次實驗
-- 網站可實際呼叫 SUMO，呈現排隊、通行率、切換次數與 Agent 決策紀錄
-- 額外加入雨天與大型活動車流，作為互動式情境展示
-- 目前採規則式自主 Agent；實驗結果顯示多 Agent 並非所有指標都一定較好
-
-**技術：** Python · SUMO · TraCI · HTML · CSS · JavaScript
-
----
-
-### 💊 [Smart Medicine Cabinet｜智慧藥櫃](https://github.com/aa0909998429-ux/Smart_Medicine_Cabinet)
-
-以 Flutter 製作智慧藥櫃原型，整合中／日文 OCR、條碼掃描、SQLite 藥品搜尋、庫存與效期管理，以及重複有效成分提醒。
-
-- 內建具來源與授權說明的 TFDA 藥品資料快照
-- 支援庫存、服藥紀錄與 JSON 備份
-- 透過 GitHub Actions 執行 analyze、test 與 debug APK build
-- 專案僅供學習與原型展示，不宣稱提供醫療診斷
-
-**技術：** Flutter · Dart · SQLite · Google ML Kit · GitHub Actions
-
----
-
-### 🔐 [Taiwan PII Filter｜本地端個資過濾](https://github.com/aa0909998429-ux/tw-pii-filter)
-
-在資料送往雲端 AI 前，先於本機偵測並去識別化臺灣常見個資，降低敏感資料外洩風險。
-
-- 結合格式規則、檢核碼驗證、NER 與風險評分
-- 規劃瀏覽器擴充與 AI coding agent API Proxy 兩種使用方式
-- 僅使用合成測試資料，不收錄真實個資
-- 團隊專案；我參與 Agent 防護、還原流程與系統整合
-
-**技術：** Python · JavaScript · NLP · Browser Extension · API Proxy
-
----
-
-### 🕸️ [Distributed Wikipedia TF-IDF](https://github.com/aa0909998429-ux/distributed-wikipedia-tfidf)
-
-以 Docker Compose 建立分散式 Wikipedia 文字分析系統，透過多個 Python Worker 處理爬取、中文斷詞與 TF-IDF 關鍵字分析，並以 PHP 儀表板呈現結果。
-
-**技術：** Python · Docker Compose · PHP · Jieba · TF-IDF
-
-## 其他作品
-
-| 專案 | 簡介 |
+| 專案 | 專案特色與技術重點 |
 |---|---|
-| [StockLens AI Agent](https://github.com/aa0909998429-ux/stocklens-ai-agent) | 可離線執行的股票 CSV 分析原型，計算報酬、波動度、最大回撤與移動平均，並保留工具呼叫紀錄。 |
-| [Stock Prediction Dashboard](https://github.com/aa0909998429-ux/Stock-Prediction-Dashboard) | 使用 Flask 與 Shioaji API 製作台股分析儀表板。 |
-| [Smart Weight Scale](https://github.com/aa0909998429-ux/Smart_Weight_Scale) | 使用 Python 與 Bleak 連接 BLE 智慧體重計並解析即時資料。 |
-| [Future Crossroads](https://github.com/aa0909998429-ux/future-crossroads) | 讓使用者比較不同選擇、代價與下一步的互動式情境網站。 |
+| [AI 智慧交通號誌控制](https://github.com/aa0909998429-ux/traffic-agent-project) | 以 SUMO／TraCI 建立 2×2 四路口模擬，比較固定號誌、單一 Agent 與多 Agent 協調；完成 4 種正式情境、120 次實驗，並提供互動式網站 DEMO。 |
+| [Smart Medicine Cabinet](https://github.com/aa0909998429-ux/Smart_Medicine_Cabinet) | 使用 Flutter 建置智慧藥櫃原型，整合中／日文 OCR、SQLite 本機藥品搜尋、庫存追蹤、症狀篩選與重複有效成分提醒。 |
+| [Distributed Wikipedia TF-IDF](https://github.com/aa0909998429-ux/distributed-wikipedia-tfidf) | 以 Docker Compose 建置分散式 Wikipedia 爬蟲，搭配 PHP 儀表板、3 個 Python Worker、Jieba 中文斷詞與 TF-IDF 關鍵字分析。 |
+| [Future Crossroads](https://github.com/aa0909998429-ux/future-crossroads) | 互動式未來情境模擬網站：比較不同選擇的可能結果、代價與下一步。 |
+| [Stock Prediction Dashboard](https://github.com/aa0909998429-ux/Stock-Prediction-Dashboard) | 使用 Python、Flask 與 Shioaji API 建立台股分析儀表板，整合市場資料、技術指標、機器學習預測及投資組合視覺化。 |
+| [Smart Weight Scale](https://github.com/aa0909998429-ux/Smart_Weight_Scale) | 使用 Python 與 Bleak 連接 BLE 智慧體重計，透過預先掃描、快速握手、自動重試與 Nordic UART 解析即時體重資料。 |
 
-## 研究與團隊經驗
+## 團隊專案
 
-**Sarcopenia Skeletal Detection（私人專案）**  
-與團隊製作結合凱比機器人、C922 攝影機與骨架分析的肌少症初步風險篩檢原型，定位為可行性研究而非醫療診斷。我主要負責系統整合、凱比互動、語音辨識、硬體連線測試與競賽文件；部分完整實機流程仍在驗證中。因專案涉及醫療個案資料，程式庫不公開。
+| 專案 | 專案特色與技術重點 | 團隊 |
+|---|---|---|
+| [Taiwan PII Filter](https://github.com/JustinGNPS/tw-pii-filter) | 在資料送往雲端 AI 前，於本機偵測並去識別化臺灣常見個資；結合檢核碼驗證、NER 語意偵測、風險評分與可逆還原機制。 | 4 人 · [我的貢獻](https://github.com/JustinGNPS/tw-pii-filter/commits?author=aa0909998429-ux) |
+| [PolicyVault Sentinel](https://github.com/MrJ6000/god_damn_chill_out) | 企業應付帳款的 AI 安全授權原型；以 Next.js、React、Express、TypeScript、Solidity 與 Foundry 分離 AI 付款提案、確定性政策與鏈上合約檢查。 | 5 人 · [我的貢獻](https://github.com/MrJ6000/god_damn_chill_out/commits?author=aa0909998429-ux) |
+| Sarcopenia Skeletal Detection 🔒 | 結合凱比機器人與骨架分析的肌少症初步風險篩檢系統（非醫療診斷）：凱比負責語音引導與結果呈現，電腦端以 C922 錄影、MediaPipe 擷取骨架，並以 ST-GCN／Shift-GCN 等模型推論起立坐下、行走、半蹲三項動作。 | 4 人＋指導教授 · 我負責系統整合、凱比互動、語音辨識與競賽文件 · 含醫療個案資料，repo 不公開 |
 
-## 技術工具
+<details>
+<summary><b>Sarcopenia Skeletal Detection：我負責的工作</b></summary>
 
-- **Languages：** Python · TypeScript · JavaScript · PHP · Dart · Solidity
-- **Frameworks：** Flutter · Flask · Next.js · React · Express
-- **AI / Data：** MediaPipe · Whisper · NER · TF-IDF · Jieba
-- **Systems：** SUMO / TraCI · Docker · BLE · ADB · Git / GitHub
+- **系統整合**：規劃「凱比負責互動、電腦負責分析」的雙端架構，把組員完成的模型、伺服器與介面串成可實際操作的檢測流程；實作並測試 USB 本機轉接與 Wi-Fi 兩種連線方式，以 Git 分支管理整合版本。
+- **自動化互動流程**：啟動 → C922 確認受測者完整入鏡 → 凱比詢問姓名 → 語音辨識比對 Excel 名冊並帶入基本資料 → 本人確認 → 依序引導三項動作 → 上傳影片、分析並顯示結果。
+- **語音辨識**：導入離線 Whisper 中文辨識，以名冊姓名與別名作為辨識提示；修正 Whisper 與 PyAV 版本不相容問題；處理凱比語音被 C922 麥克風收回的回音問題（播放結束後才收音、辨識時暫停提示音、回音過濾）。凱比內建麥克風收音已完成程式整合與單元測試，完整實機流程仍在驗證中。
+- **硬體與實機測試**：凱比 ADB／USB 偵錯與反向連線、C922 影像與麥克風驗證、攝影機黑畫面與裝置辨識排除、人物入鏡與拍攝距離調整。
+- **競賽與研究文件**：撰寫競賽企畫書、產品介紹、市場與競品分析（含 PoseFit 比較）、SDGs 對應、簡報與進度報告；明確區分已完成、待驗證與未來規劃。
+
+</details>
+
+## Skills
+
+**Languages:** Python · TypeScript · JavaScript · PHP · Dart · Solidity
+**Frameworks & Tools:** Flutter · Flask · Next.js · React · Express · Foundry · Docker · MediaPipe · Whisper · ADB · Git/GitHub
+**Domains:** System Integration · Distributed Systems · Web Crawling · Data Analysis · NLP (TF-IDF, Jieba, NER) · Speech Recognition · BLE
 
 ## Contact
 
